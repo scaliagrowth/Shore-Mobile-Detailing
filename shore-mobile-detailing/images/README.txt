@@ -1,0 +1,1 @@
+Place any locally-hosted images here. The site currently references images directly from shoremobiledetailing.com.
