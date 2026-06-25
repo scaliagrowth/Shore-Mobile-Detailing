@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "shoremobiledetailing",
+  "compatibility_date": "2026-06-25",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "shore-mobile-detailing"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
